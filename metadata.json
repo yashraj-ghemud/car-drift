@@ -1,0 +1,6 @@
+{
+  "name": "3D Drift and Drive Simulator",
+  "description": "An immersive 3D car driving and drifting simulator featuring manual transmission, physics-based handling, real-time engine audio synthesis, cockpit views, damage modeling, and dynamic weather handling.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
