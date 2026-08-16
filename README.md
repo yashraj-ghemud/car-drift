@@ -1,5 +1,32 @@
-# car-drift
-> Front-end React + Three.js 3D car driving/drifting simulator (Vite + TypeScript + Tailwind).
+<p align="center">
+  <img src="./.github/readme-assets/playground.gif" alt="Animated playground / experience visual for car-drift" width="100%" />
+</p>
+
+<h1 align="center">car-drift</h1>
+
+<p align="center"><strong>Front-end React + Three.js 3D car driving/drifting simulator (Vite + TypeScript + Tailwind).</strong></p>
+
+<p align="center"><code>REPO//SIGNAL</code> · <code>PLAYGROUND / EXPERIENCE</code> · <code>LOOPING README EXPERIENCE</code></p>
+
+## Live signal
+
+| Lens | Readout |
+| --- | --- |
+| Portfolio lane | **PLAYGROUND / EXPERIENCE** |
+| Code surface | **19** tracked files observed |
+| Primary materials | **React TSX, JSON, TypeScript, Markdown** |
+| Verification | **0** test-related files observed |
+
+> A kinetic frame for interaction, play, and visual craft. The animated frame above is a lightweight visual signature; the sections below remain the source of truth for implementation details.
+
+## Motion map
+
+`DISCOVER` → `INTERACT` → `ITERATE`
+
+Start with the experience surface, follow the main interaction loop, then iterate on feedback, accessibility, and performance. The README is designed as a quick visual entry point before the deeper project dossier.
+
+<details open>
+<summary><strong>Open the full project dossier</strong></summary>
 
 ## Overview
 car-drift is a single-page client application that renders a 3D driving/drifting simulator in the browser. The app composes a Three.js scene, a physics loop, a HUD and control panels, and a Web Audio-based engine synthesizer. The repository contains a Vite-based frontend project written in TypeScript and React.
@@ -105,3 +132,9 @@ For contributors: verify that truncated files are completed and imports resolve 
 - Follow existing project conventions (TypeScript, Vite, Tailwind) and run:
   - npm run lint (type-check)
   - npm run dev (local development server)
+
+</details>
+
+---
+
+<p align="center"><sub>README motion system · visual layer by RepoSignal · implementation details remain project-specific</sub></p>
