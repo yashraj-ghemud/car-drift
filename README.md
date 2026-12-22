@@ -6,8 +6,7 @@ A driving sim in the browser that expects you to close the door, start the engin
 
 **[Drive →](https://yashraj-ghemud.github.io/car-drift/)**
 
-<img src=".github/readme-assets/screen.jpg" alt="Screenshot of Drift & Drive 3D" width="49%">
-<img src=".github/readme-assets/screen2.jpg" alt="Screenshot of Drift & Drive 3D" width="49%">
+<img src=".github/readme-assets/screen.jpg" alt="Screenshot of Drift & Drive 3D" width="48%"> <img src=".github/readme-assets/screen2.jpg" alt="Screenshot of Drift & Drive 3D" width="48%">
 
 - A six-speed gearbox, semi-automatic or fully manual with a clutch you can stall.
 - Fuel, engine temperature, damage, speed limits, traffic lights and a horn.
